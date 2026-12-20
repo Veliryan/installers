@@ -123,5 +123,7 @@ clear
 echo "############################################################################################"
 echo "NOTICE: Installation is finished but there are still steps left for your full configuration:"
 echo "  - Configure your greeter. By Default it is tuigreet (/etc/greetd/config.toml)"
+echo "    - Once configured do enable it via 'sudo systemctl enable greetd'"
 echo "  - Configure Noctalia."
 echo "  - Start neovim a few times and let it install all the plugins."
+echo "  - Configure Goverlay"
