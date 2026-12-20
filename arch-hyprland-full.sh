@@ -17,6 +17,8 @@ do_countdown(){
 }
 
 # --- --- --- ---
+echo "Updating System..."
+sudo pacman -Syu --noconfirm
 
 echo "This installer is meant for an archlinux System with an Nvidia GPU."
 read -p "Are you on an archlinux System with a Nvidia GPU. [Y/n]" answer
@@ -37,6 +39,7 @@ read -p "Would you like to setup Secure Boot?. [Y/n]" sb_answer
 
 case "$sb_answer" in
     y|Y)
+        sudo pacman -S --needed --noconfirm sbctl
         sudo sbctl create-keys
         sudo sbctl verify | while read -r prefix current postfix; do
             if [[ $current == /boot/* ]]; then
@@ -87,7 +90,7 @@ echo "All package managers are found."
 nvidia_drivers=("nvidia-open" "nvidia-utils")
 gaming_packages=("vesktop-bin" "steam" "lib32-nvidia-utils" "vulkan-icd-loader" "lib32-vulkan-icd-loader" "gamemode" "lib32-gamemode" "gamescope" "mangohud" "lib32-mangohud" "goverlay" "protonup-qt-bin")
 
-packages=("sbctl" "wl-clipboard" "hyprland" "noctalia" "greetd-tuigreet" "xdg-user-dirs" "xdg-utils" "git" "github-cli" "openssh" "fd" "fzf" "ripgrep" "zip" "unzip" "7zip" "go" "npm" "neovim" "ghostty" "firefox" "thunar" "thunar-archive-plugin" "thunar-media-tags-plugin" "zed" "xdg-desktop-portal" "xdg-desktop-portal-gtk" "gnome-disk-utility")
+packages=("sbctl" "wl-clipboard" "hyprland" "noctalia" "greetd-tuigreet" "xdg-user-dirs" "xdg-utils" "git" "github-cli" "openssh" "fd" "fzf" "ripgrep" "zip" "unzip" "7zip" "go" "npm" "neovim" "ghostty" "firefox" "thunar" "thunar-archive-plugin" "thunar-media-tags-plugin" "zed" "xdg-desktop-portal" "xdg-desktop-portal-hyprland" "gnome-disk-utility")
 
 echo ""
 echo "The Following Packages will be installed: "
