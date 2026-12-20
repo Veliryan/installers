@@ -90,7 +90,7 @@ echo "All package managers are found."
 nvidia_drivers=("nvidia-open" "nvidia-utils")
 gaming_packages=("vesktop-bin" "steam" "lib32-nvidia-utils" "vulkan-icd-loader" "lib32-vulkan-icd-loader" "gamemode" "lib32-gamemode" "gamescope" "mangohud" "lib32-mangohud" "goverlay" "protonup-qt-bin")
 
-packages=("sbctl" "wl-clipboard" "hyprland" "noctalia" "greetd-tuigreet" "xdg-user-dirs" "xdg-utils" "git" "github-cli" "openssh" "fd" "fzf" "ripgrep" "zip" "unzip" "7zip" "brightnessctl" "ddcutil" "playerctl" "go" "npm" "neovim" "ghostty" "firefox" "thunar" "thunar-archive-plugin" "thunar-media-tags-plugin" "zed" "xdg-desktop-portal" "xdg-desktop-portal-hyprland" "gnome-disk-utility")
+packages=("sbctl" "pacman-contrib" "wl-clipboard" "hyprland" "noctalia" "greetd-tuigreet" "xdg-user-dirs" "xdg-utils" "git" "github-cli" "openssh" "fd" "fzf" "ripgrep" "zip" "unzip" "7zip" "brightnessctl" "ddcutil" "playerctl" "yt-dlp" "mpv" "mpv-mpris" "jq" "curl" "netcat" "go" "npm" "neovim" "ghostty" "firefox" "thunar" "thunar-archive-plugin" "thunar-media-tags-plugin" "zed" "xdg-desktop-portal" "xdg-desktop-portal-hyprland" "gnome-disk-utility")
 
 echo ""
 echo "The Following Packages will be installed: "
